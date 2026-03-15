@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechPath – Discover Your Tech Domain</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Top Navigation -->
+    <header class="tp-header">
+      <div class="tp-header-inner">
+        <a href="index.html" class="tp-logo" aria-label="TechPath home">
+          Tech Path
+        </a>
+
+        <nav class="tp-nav">
+          <button class="tp-nav-item" data-panel="all-domains">All Domains</button>
+          <button class="tp-nav-item" data-panel="technical">Technical Domains</button>
+          <button class="tp-nav-item" data-panel="non-technical">Non Technical Domains</button>
+          <button class="tp-nav-item" data-panel="creative">Creative</button>
+          <button class="tp-nav-item link-like" id="learningTrigger">Learning</button>
+          <button class="tp-nav-item" data-panel="more">More</button>
+        </nav>
+
+        <div class="tp-header-actions">
+          <div class="tp-search-wrapper">
+            <input
+              type="text"
+              class="tp-search-input"
+              placeholder="Search a domain..."
+            />
+          </div>
+          <div class="tp-contact">
+            <span class="tp-contact-label">Call us:</span>
+            <a href="tel:9692073036" class="tp-contact-phone">9692073036</a>
+          </div>
+          <div class="tp-action-icons">
+            <button class="tp-btn tp-btn-ghost">Login</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating Panels -->
+      <div class="tp-panels">
+        <!-- All Domains Panel -->
+        <section
+          class="tp-panel"
+          id="panel-all-domains"
+          aria-hidden="true"
+        >
+          <div class="tp-panel-inner">
+            <div class="tp-panel-left">
+              <h3>All Domains</h3>
+              <ul class="tp-domain-list" id="allDomainsList">
+                <li data-illustration="game-dev">Game Development</li>
+                <li data-illustration="app-dev">App Development</li>
+                <li data-illustration="web-dev">Web Development</li>
+                <li data-illustration="ai-ml">AI / ML</li>
+                <li data-illustration="cloud">Cloud Computing</li>
+                <li data-illustration="data-science">Data Science</li>
+                <li data-illustration="cyber">Cybersecurity</li>
+                <li data-illustration="uiux">UI / UX Design</li>
+                <li data-illustration="graphic">Graphic Design</li>
+                <li data-illustration="animator">Animator</li>
+                <li data-illustration="game-art">Game Art</li>
+                <li data-illustration="product-design">Product Design</li>
+                <li data-illustration="consultant">Tech Consultant</li>
+                <li data-illustration="startup">Startup / Entrepreneurship</li>
+              </ul>
+            </div>
+            <div class="tp-panel-right">
+              <div class="tp-illustration" id="domainIllustration">
+                <div class="tp-illustration-phone">
+                  <div class="tp-illustration-face">
+                    <span class="eye"></span>
+                    <span class="eye"></span>
+                    <span class="smile"></span>
+                  </div>
+                  <div class="tp-illustration-pulse"></div>
+                </div>
+                <p class="tp-illustration-text">
+                  Tap a domain on the left to see its vibe.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Technical Domains Panel -->
+        <section
+          class="tp-panel"
+          id="panel-technical"
+          aria-hidden="true"
+        >
+          <div class="tp-panel-inner small">
+            <div class="tp-panel-left">
+              <h3>Technical Domains</h3>
+              <ul class="tp-domain-list condensed">
+                <li>Web Development</li>
+                <li>Game Development</li>
+                <li>App Development</li>
+                <li>AI / ML</li>
+                <li>Data Science</li>
+                <li>Cybersecurity</li>
+                <li>Cloud Computing</li>
+              </ul>
+            </div>
+            <div class="tp-panel-right simple-text">
+              <p>
+                Explore hands-on technical fields where you build, secure, and
+                scale digital products.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Non Technical Panel -->
+        <section
+          class="tp-panel"
+          id="panel-non-technical"
+          aria-hidden="true"
+        >
+          <div class="tp-panel-inner small">
+            <div class="tp-panel-left">
+              <h3>Non Technical Domains</h3>
+              <ul class="tp-domain-list condensed">
+                <li>Product Design</li>
+                <li>Tech Consultant</li>
+                <li>Startup / Entrepreneurship</li>
+              </ul>
+            </div>
+            <div class="tp-panel-right simple-text">
+              <p>
+                Shape product strategy, business models, and innovation without
+                deep coding.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Creative Panel -->
+        <section
+          class="tp-panel"
+          id="panel-creative"
+          aria-hidden="true"
+        >
+          <div class="tp-panel-inner small">
+            <div class="tp-panel-left">
+              <h3>Creative Domains</h3>
+              <ul class="tp-domain-list condensed">
+                <li>UI / UX Design</li>
+                <li>Graphic Design</li>
+                <li>Animator</li>
+                <li>Game Art</li>
+              </ul>
+            </div>
+            <div class="tp-panel-right simple-text">
+              <p>
+                Turn imagination into interfaces, visuals, animations, and
+                immersive game worlds.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- More Panel -->
+        <section
+          class="tp-panel"
+          id="panel-more"
+          aria-hidden="true"
+        >
+          <div class="tp-panel-inner small">
+            <div class="tp-panel-left">
+              <h3>More</h3>
+              <ul class="tp-domain-list condensed">
+                <li><a href="#about">About TechPath</a></li>
+                <li><a href="#popular-domains">Popular Domains</a></li>
+                <li><a href="#learning">How TechPath Works</a></li>
+              </ul>
+            </div>
+            <div class="tp-panel-right simple-text">
+              <p>
+                Jump to key sections to understand how TechPath can guide your
+                journey.
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="tp-hero">
+        <div class="tp-hero-inner">
+          <div class="tp-hero-content">
+            <p class="tp-badge">Student-first tech discovery engine</p>
+            <h1>Find Your Real Tech Path</h1>
+            <p class="tp-hero-sub">
+              Discover the tech field that matches your interests, hobbies and
+              thinking style – not just your marks.
+            </p>
+            <div class="tp-hero-actions">
+              <button class="tp-btn tp-btn-primary" id="startDiscoveryHero">
+                Start Discovery
+              </button>
+              <a href="#popular-domains" class="tp-btn tp-btn-secondary">
+                Explore Domains
+              </a>
+            </div>
+            <div class="tp-hero-footnote">
+              <span class="dot"></span>
+              <span>3–5 minutes · No signup required</span>
+            </div>
+          </div>
+          <div class="tp-hero-visual">
+            <div class="tp-robot-mascot">
+              <div class="tp-byte-ball">
+                <div class="tp-byte-face">
+                  <div class="tp-byte-eyes">
+                    <div class="tp-byte-eye"></div>
+                    <div class="tp-byte-eye"></div>
+                  </div>
+                  <div class="tp-byte-smile"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Popular Domains -->
+      <section class="tp-section" id="popular-domains">
+        <div class="tp-section-header">
+          <h2>Popular Domains</h2>
+          <p>
+            Explore in-demand paths and see which ones resonate with your daily
+            life and mindset.
+          </p>
+        </div>
+        <div class="tp-grid tp-grid-4">
+          <article class="tp-domain-card" style="grid-area: box1">
+            <h3>AI / ML</h3>
+            <p>
+              Teach machines to learn from data and make intelligent decisions.
+            </p>
+          </article>
+          <article class="tp-domain-card" style="grid-area: box2">
+            <h3>Cybersecurity</h3>
+            <p>
+              Protect systems, applications, and people from digital threats.
+            </p>
+          </article>
+          <article class="tp-domain-card" style="grid-area: box3">
+            <h3>Web Development</h3>
+            <p>
+              Build fast, interactive websites and web apps used every day.
+            </p>
+          </article>
+          <article class="tp-domain-card" style="grid-area: box4">
+            <h3>Game Development</h3>
+            <p>
+              Create immersive game worlds, mechanics, and player experiences.
+            </p>
+          </article>
+          <article class="tp-domain-card" style="grid-area: box5">
+            <h3>UI / UX Design</h3>
+            <p>
+              Design beautiful, intuitive experiences that users love to use.
+            </p>
+          </article>
+          <article class="tp-domain-card" style="grid-area: box6">
+            <h3>Cloud Computing</h3>
+            <p>
+              Run, scale, and manage applications on global cloud platforms.
+            </p>
+          </article>
+          <article class="tp-domain-card" style="grid-area: box7">
+            <h3>Graphic Design</h3>
+            <p>
+              Create stunning visuals, branding, and marketing materials.
+            </p>
+          </article>
+          <article class="tp-domain-card" style="grid-area: box8">
+            <h3>Data Science</h3>
+            <p>
+              Turn raw data into insights, stories, and smarter decisions.
+            </p>
+          </article>
+          <article class="tp-domain-card hide-app-dev" style="grid-area: box9">
+            <h3>App Development</h3>
+            <p>
+              Build mobile apps that live in everyone's pocket.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Learning / How it works -->
+      <section class="tp-section tp-section-alt" id="learning">
+        <div class="tp-section-header">
+          <h2>How TechPath Helps You Decide</h2>
+          <p>
+            TechPath turns your hobbies and natural thinking patterns into clear
+            domain suggestions.
+          </p>
+        </div>
+        <div class="tp-grid tp-grid-3 tp-learning-grid">
+          <div class="tp-step-card">
+            <span class="tp-step-number">1</span>
+            <h3>Capture Your Everyday Routine</h3>
+            <p>
+              We start with how you actually spend your time – morning to night
+              – plus your extra interests.
+            </p>
+          </div>
+          <div class="tp-step-card">
+            <span class="tp-step-number">2</span>
+            <h3>Decode Your Hobby Patterns</h3>
+            <p>
+              You pick your hobbies and we map them to creative, analytical,
+              or entrepreneurial strengths.
+            </p>
+          </div>
+          <div class="tp-step-card">
+            <span class="tp-step-number">3</span>
+            <h3>Interactive Question Flow</h3>
+            <p>
+              Our smartphone guide asks targeted questions, adapting based on
+              your previous answers.
+            </p>
+          </div>
+          <div class="tp-step-card">
+            <span class="tp-step-number">4</span>
+            <h3>Domain Match Result</h3>
+            <p>
+              You get a primary, secondary, and related domains – not generic
+              exam-based suggestions.
+            </p>
+          </div>
+          <div class="tp-step-card">
+            <span class="tp-step-number">5</span>
+            <h3>Roadmap to Start</h3>
+            <p>
+              See a simple, visual roadmap so you know what to learn and build
+              next.
+            </p>
+          </div>
+          <div class="tp-step-card">
+            <span class="tp-step-number">6</span>
+            <h3>Start Your Journey</h3>
+            <p>
+              Begin with small projects, join communities, and build your
+              portfolio step by step.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- About TechPath -->
+      <section class="tp-section" id="about">
+        <div class="tp-section-header">
+          <h2>About TechPath</h2>
+          <p>
+            TechPath is built for students who feel “interested in tech” but
+            don’t know which direction to go.
+          </p>
+        </div>
+        <div class="tp-about-layout">
+          <div class="tp-about-text">
+            <p>
+              Instead of random course suggestions, TechPath looks at who you
+              are – your hobbies, your curiosity style, and how you naturally
+              solve problems. Using this, it highlights tech domains that
+              actually fit you.
+            </p>
+            <p>
+              Whether you are more into creative visuals, logical puzzles,
+              people leadership, or tinkering with systems, TechPath translates
+              that into clear pathways like UI/UX, Game Dev, Cybersecurity, Data
+              Science, and more.
+            </p>
+          </div>
+          <div class="tp-about-card">
+            <h3>Why it matters</h3>
+            <ul>
+              <li>Reduce confusion about “which tech field is right for me?”</li>
+              <li>Connect your real interests with real-world careers</li>
+              <li>Get starting steps instead of vague advice</li>
+            </ul>
+            <button class="tp-btn tp-btn-primary" id="startDiscoveryAbout">
+              Start Your Discovery
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Learning Panel -->
+    <div class="tp-learning-backdrop" id="learningPanel" aria-hidden="true">
+      <div class="tp-learning-panel" role="dialog" aria-modal="true" aria-labelledby="learningTitle">
+        <button class="tp-learning-close" id="learningClose" aria-label="Close learning">
+          ×
+        </button>
+        <header class="tp-learning-header">
+          <p class="tp-learning-kicker">Guided tech & creative discovery</p>
+          <h2 id="learningTitle">About TechPath</h2>
+        </header>
+        <div class="tp-learning-body">
+          <section class="tp-learning-section">
+            <h3>What is TechPath</h3>
+            <p>
+              TechPath is a discovery companion that helps you figure out which
+              tech or creative domain truly fits your mind, not just your marks
+              or the latest trend.
+            </p>
+            <p>
+              Instead of throwing random course lists at you, TechPath looks at
+              how you think, what you enjoy doing daily, and the kind of
+              problems you naturally like to solve.
+            </p>
+          </section>
+
+          <section class="tp-learning-section">
+            <h3>What TechPath Helps You With</h3>
+            <ul>
+              <li>Choosing between domains like AI / ML, Web, Game Dev, UI / UX, Cybersecurity and more.</li>
+              <li>Connecting your hobbies (gaming, drawing, puzzles, leadership, etc.) to real career paths.</li>
+              <li>Understanding whether you lean more towards creative, analytical, strategic, or leadership roles.</li>
+              <li>Getting clarity on “where to start” instead of being stuck at the first step.</li>
+            </ul>
+          </section>
+
+          <section class="tp-learning-section">
+            <h3>How It Works</h3>
+            <ol>
+              <li>
+                <strong>Capture your routine</strong><br />
+                You quickly describe how your mornings, afternoons, evenings and
+                weekends usually look.
+              </li>
+              <li>
+                <strong>Select your hobbies</strong><br />
+                You tap on hobby bubbles like gaming, drawing, coding experiments,
+                logic games, leadership, entrepreneurship thinking, and more.
+              </li>
+              <li>
+                <strong>Answer smart questions</strong><br />
+                Our friendly smartphone guide asks short, adaptive questions based
+                on what you selected, similar to an Akinator-style experience.
+              </li>
+              <li>
+                <strong>See your best-fit domains</strong><br />
+                TechPath suggests a primary domain, a secondary option, and
+                related fields that match your style.
+              </li>
+              <li>
+                <strong>Follow a simple roadmap</strong><br />
+                You get a 4–5 step roadmap so you know what to learn, what to build,
+                and how to move towards internships or first projects.
+              </li>
+            </ol>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- Start Discovery Modal -->
+    <div class="tp-modal-backdrop" id="discoveryModal" aria-hidden="true">
+      <div class="tp-modal">
+        <button class="tp-modal-close" id="closeDiscoveryModal" aria-label="Close discovery">
+          ×
+        </button>
+
+        <div class="tp-modal-stage" id="stage-intro">
+          <div class="tp-modal-header">
+            <h2>Start Your Tech Discovery</h2>
+            <p>Tell us about your routine and hobbies. It takes just a few minutes.</p>
+          </div>
+          <div class="tp-modal-body tp-modal-grid">
+            <div class="tp-modal-column routine">
+              <h3>Daily Routine</h3>
+              <div class="tp-field-group">
+                <label for="routine-morning">Morning</label>
+                <textarea id="routine-morning" rows="2" placeholder="School, classes, self-study, exercise..."></textarea>
+              </div>
+              <div class="tp-field-group">
+                <label for="routine-afternoon">Afternoon</label>
+                <textarea id="routine-afternoon" rows="2" placeholder="Coaching, projects, sports..."></textarea>
+              </div>
+              <div class="tp-field-group">
+                <label for="routine-evening">Evening</label>
+                <textarea id="routine-evening" rows="2" placeholder="Gaming, homework, hobbies..."></textarea>
+              </div>
+              <div class="tp-field-group">
+                <label for="routine-night">Night</label>
+                <textarea id="routine-night" rows="2" placeholder="Reading, YouTube, coding..."></textarea>
+              </div>
+              <div class="tp-field-group">
+                <label for="routine-extra">Extra</label>
+                <textarea id="routine-extra" rows="2" placeholder="Weekends, competitions, side projects..."></textarea>
+              </div>
+            </div>
+
+            <div class="tp-modal-column hobbies">
+              <h3>Select Your Hobbies</h3>
+              <div class="tp-hobby-badges" id="hobbyBadges">
+                <button type="button" data-hobby="Drawing">Drawing</button>
+                <button type="button" data-hobby="Sketching">Sketching</button>
+                <button type="button" data-hobby="Storytelling">Storytelling</button>
+                <button type="button" data-hobby="Story Writing">Story Writing</button>
+                <button type="button" data-hobby="Gaming">Gaming</button>
+                <button type="button" data-hobby="Puzzle Solving">Puzzle Solving</button>
+                <button type="button" data-hobby="Mathematics Interest">Mathematics Interest</button>
+                <button type="button" data-hobby="Coding Experiments">Coding Experiments</button>
+                <button type="button" data-hobby="Interface Designing">Interface Designing</button>
+                <button type="button" data-hobby="Photo Editing">Photo Editing</button>
+                <button type="button" data-hobby="Video Editing">Video Editing</button>
+                <button type="button" data-hobby="Data Analysis">Data Analysis</button>
+                <button type="button" data-hobby="Technology Exploring">Technology Exploring</button>
+                <button type="button" data-hobby="Problem Solving">Problem Solving</button>
+                <button type="button" data-hobby="System Breaking Curiosity">System Breaking Curiosity</button>
+                <button type="button" data-hobby="Organizing Things">Organizing Things</button>
+                <button type="button" data-hobby="Leadership">Leadership</button>
+                <button type="button" data-hobby="Team Coordination">Team Coordination</button>
+                <button type="button" data-hobby="Entrepreneurship Thinking">Entrepreneurship Thinking</button>
+                <button type="button" data-hobby="Researching Topics">Researching Topics</button>
+                <button type="button" data-hobby="Logic Games">Logic Games (Chess etc.)</button>
+                <button type="button" data-hobby="Visual World Building">Visual World Building</button>
+                <button type="button" data-hobby="User Behavior Observation">User Behavior Observation</button>
+                <button type="button" data-hobby="Automation Thinking">Automation Thinking</button>
+              </div>
+              <div class="tp-field-group other-hobby">
+                <label for="other-hobbies">Other hobbies</label>
+                <input
+                  type="text"
+                  id="other-hobbies"
+                  placeholder="Add anything else you love doing..."
+                />
+              </div>
+            </div>
+          </div>
+          <div class="tp-modal-footer">
+            <button class="tp-btn tp-btn-primary" id="submitRoutine">
+              Continue & Start Questions
+            </button>
+          </div>
+        </div>
+
+        <!-- Question Flow Stage -->
+        <div class="tp-modal-stage" id="stage-questions" aria-hidden="true">
+          <div class="tp-modal-header with-avatar">
+            <div class="tp-modal-avatar">
+              <div class="tp-byte-ball small">
+                <div class="tp-byte-face">
+                  <div class="tp-byte-eyes">
+                    <div class="tp-byte-eye"></div>
+                    <div class="tp-byte-eye"></div>
+                  </div>
+                  <div class="tp-byte-smile"></div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <h2>Smart Question Flow</h2>
+              <p id="questionSubtitle">
+                I’ll ask a few quick questions based on what you selected.
+              </p>
+            </div>
+          </div>
+          <div class="tp-modal-body">
+            <div class="tp-question-card">
+              <p class="tp-question-text" id="questionText">
+                Loading your first question...
+              </p>
+              <div class="tp-question-options" id="questionOptions"></div>
+              <div class="tp-question-progress">
+                <div class="tp-progress-bar">
+                  <div class="tp-progress-value" id="questionProgress"></div>
+                </div>
+                <span id="questionCounter">0 / 0</span>
+              </div>
+            </div>
+          </div>
+          <div class="tp-modal-footer">
+            <button class="tp-btn tp-btn-secondary" id="backToIntro">
+              Back
+            </button>
+            <button class="tp-btn tp-btn-primary" id="nextQuestion" disabled>
+              Next
+            </button>
+          </div>
+        </div>
+
+        <!-- Result Stage -->
+        <div class="tp-modal-stage" id="stage-result" aria-hidden="true">
+          <div class="tp-modal-header">
+            <h2>Your Best Fit Domain</h2>
+            <p>Based on your routine, hobbies, and answers, here’s your match.</p>
+          </div>
+          <div class="tp-modal-body tp-result-layout">
+            <div class="tp-result-main">
+              <div class="tp-result-block">
+                <h3>Primary</h3>
+                <p class="tp-result-title" id="primaryDomain">UI / UX Design</p>
+              </div>
+              <div class="tp-result-block">
+                <h3>Secondary</h3>
+                <p class="tp-result-title" id="secondaryDomain">
+                  Frontend Development
+                </p>
+              </div>
+              <div class="tp-result-block">
+                <h3>Other Related Fields</h3>
+                <ul id="relatedDomains">
+                  <li>Graphic Design</li>
+                  <li>Game Interface Design</li>
+                </ul>
+              </div>
+            </div>
+            <div class="tp-result-roadmap">
+              <h3>Your 5-Step Roadmap</h3>
+              <ol class="tp-roadmap-list">
+                <li>
+                  <span class="flag">Step 1</span>
+                  <div>
+                    <strong>Learn Basics</strong>
+                    <p>Understand core concepts, tools, and vocabulary.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="flag">Step 2</span>
+                  <div>
+                    <strong>Build Projects</strong>
+                    <p>Create small, focused projects to apply what you learn.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="flag">Step 3</span>
+                  <div>
+                    <strong>Learn Tools</strong>
+                    <p>Pick up industry tools and workflows for your domain.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="flag">Step 4</span>
+                  <div>
+                    <strong>Portfolio</strong>
+                    <p>Showcase your best work in a clean portfolio.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="flag">Step 5</span>
+                  <div>
+                    <strong>Career Entry</strong>
+                    <p>Internships, freelancing, and entry-level roles.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+          <div class="tp-modal-footer">
+            <button class="tp-btn tp-btn-secondary" id="restartDiscovery">
+              Try Again
+            </button>
+            <button class="tp-btn tp-btn-primary" id="closeResult">
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
